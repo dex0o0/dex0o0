@@ -4,7 +4,7 @@
 
 ### Rust Developer · Linux Enthusiast · Open Source
 
-*Building useful things, learning how systems work, and occasionally breaking them to understand them.*
+_Building useful things, learning how systems work, and occasionally breaking them to understand them._
 
 <p>
   <a href="https://github.com/dex0o0">
@@ -80,11 +80,11 @@ open-source collaboration
 ## `toolbox`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,bash,python,cs,linux,arch,git,github,vim&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=rust,bash,python,linux,arch,git,github,vim&theme=dark" />
 </p>
 
 - **Main language:** Rust
-- **Also work with:** Bash, C#, Python
+- **Also work with:** Bash, Python
 - **Environment:** Linux, Arch Linux, Hyprland
 - **Interests:** Systems programming, CLI development, automation, networking
 
